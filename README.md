@@ -1,7 +1,7 @@
 # 🚕 NYC Financial Mobility Warehouse & ML Fare Predictor (35.54M Rows | $761.5M USD)
 **Modern Data Stack:** Google BigQuery (`35.54M+ Rows`) | `dbt` (Medallion Architecture & Automated Schema Tests) | SQL (CTEs, Window Functions) | Python (`Scikit-Learn` Regression ML `93.25% R²`, `Pandas`, `Plotly`, `Streamlit`)
 
-### 🚀 [Click Here to Launch the Live 35.54M-Row BI & ML Fare Predictor Web App!](YOUR_LIVE_STREAMLIT_URL_HERE)
+### 🚀 [Click Here to Launch the Live 35.54M-Row BI & ML Fare Predictor Web App!]https://nyc-taxi-35m-bigquery-dbt-regression-ml-ldvtsngpryusqzfgvusqut.streamlit.app/)
 
 ---
 
