@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: mart_hourly_revenue_36m
+    description: "24-hour surge demand, revenue per mile, and tip rate mart across 35.54M cleaned NYC trips ($ USD)."
+    columns:
+      - name: pickup_hour
+        tests:
+          - unique
+          - not_null
+      - name: total_revenue_usd
+        tests:
+          - not_null
+
+  - name: mart_payment_audit_36m
+    description: "Payment channel revenue share and cash tip underreporting audit across $761.4M USD ledger."
+    columns:
+      - name: payment_method
+        tests:
+          - unique
+          - not_null
+      - name: revenue_share_pct
+        tests:
+          - not_null

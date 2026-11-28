@@ -1,0 +1,6 @@
+payment_method,total_trips,total_revenue_usd,total_tips_usd,avg_base_fare_usd,avg_tip_usd,revenue_share_pct
+Credit Card,27269349,599491406.21,92505204.81,14.44,3.39,78.72
+Cash,6923883,125610144.14,2522.48,14.22,0,16.49
+Other / Unknown,1182523,33418149.17,4509028.5,20.7,3.81,4.39
+No Charge,97489,1720424.07,207.01,13.82,0,0.23
+Dispute,67953,1269154.97,605.47,14.77,0.01,0.17

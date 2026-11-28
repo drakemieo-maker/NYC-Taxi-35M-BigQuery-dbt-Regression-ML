@@ -1,0 +1,15 @@
+name: 'nyc_mobility_financial_warehouse'
+version: '1.0.0'
+config-version: 2
+
+profile: 'bigquery_nyc_finance'
+
+model-paths: ["models"]
+test-paths: ["tests"]
+
+models:
+  nyc_mobility_financial_warehouse:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: new_york_taxi_trips
+    database: bigquery-public-data
+    schema: new_york_taxi_trips
+    description: "Official NYC TLC Yellow Taxi Financial Ledger (35.54M+ cleaned trips | $761.4M+ USD revenue)."
+    tables:
+      - name: tlc_yellow_trips_2022
+        description: "Full-year 2022 NYC Yellow Taxi trip transactions, fares, surcharges, and tips ($ USD)."
